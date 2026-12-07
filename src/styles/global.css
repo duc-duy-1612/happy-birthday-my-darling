@@ -1174,31 +1174,48 @@ button:focus-visible {
 }
 
 .seasons-lightbox {
-  position: absolute;
+  position: fixed;
   inset: 0;
-  z-index: 20;
-  background: rgba(34, 26, 23, 0.56);
+  z-index: 60;
+  background: rgba(28, 21, 19, 0.64);
+  backdrop-filter: blur(4px);
   display: flex;
   align-items: center;
   justify-content: center;
-  padding: 24px;
+  padding: 20px;
 }
 
 .seasons-lightbox-card {
   position: relative;
-  width: min(72%, 440px);
-  max-height: 88%;
-  padding: 14px;
+  left: auto;
+  top: auto;
+  width: min(82vw, 350px);
+  height: min(80dvh, 520px);
+  padding: 15px 15px 16px;
   display: flex;
   flex-direction: column;
-  gap: 8px;
+  gap: 10px;
 }
 
-.seasons-lightbox-card img {
+.seasons-lightbox-photo-box {
+  flex: 1;
   width: 100%;
-  max-height: 58dvh;
-  object-fit: contain;
+  min-height: 0;
+  background: #f5f2eb;
+}
+
+.seasons-lightbox-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 24%;
   display: block;
+}
+
+.seasons-lightbox-img--contain {
+  object-fit: contain;
+  object-position: center;
+  background: #f6f3ec;
 }
 
 .seasons-lightbox-caption {
@@ -1208,7 +1225,9 @@ button:focus-visible {
   text-align: center;
   font-family: var(--font-mono);
   font-size: 12.5px;
+  line-height: 1.4;
   color: var(--text-ink);
+  flex-shrink: 0;
 }
 
 .seasons-lightbox-close {
@@ -1465,15 +1484,33 @@ button:focus-visible {
     padding: 10px 16px 16px;
   }
 
-  .music-split {
-    grid-template-columns: 1fr;
+  .retro-modal-viewport {
     overflow-y: auto;
-    align-content: start;
-    gap: 18px;
+  }
+
+  .music-split {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    justify-content: flex-start;
+    height: auto;
+    min-height: 100%;
+    gap: 16px;
+    padding: 16px;
+  }
+
+  .spotify-card {
+    flex-shrink: 0;
+    width: 100%;
   }
 
   .vinyl-stage-tile {
-    max-width: 210px;
+    flex-shrink: 0;
+    align-self: center;
+    width: 184px;
+    max-width: 184px;
+    padding: 16px;
+    margin-bottom: 4px;
   }
 
   .compliment-left-2,
@@ -1569,23 +1606,54 @@ button:focus-visible {
     overflow-y: auto;
   }
 
-  .spotify-card-header {
-    flex-direction: column;
-    align-items: center;
-    text-align: center;
+  .music-split {
+    padding: 12px;
+    gap: 14px;
   }
 
-  .spotify-title-row,
-  .spotify-author-row,
-  .spotify-transport {
-    justify-content: center;
+  .spotify-card-header {
+    flex-direction: row;
+    align-items: flex-start;
+    text-align: left;
+    gap: 12px;
+    padding: 14px 14px 10px;
+  }
+
+  .spotify-cover {
+    width: 78px;
+    height: 78px;
+  }
+
+  .spotify-title {
+    font-size: 17px;
+    margin-top: 0;
+  }
+
+  .spotify-author-row {
+    font-size: 11px;
   }
 
   .spotify-save-btn {
-    align-self: center;
+    font-size: 11px;
   }
 
-  /* Responsive flow for 7 postage-stamp photos on narrow screens */
+  .spotify-transport {
+    margin-top: 4px;
+    gap: 6px;
+  }
+
+  .spotify-play-btn {
+    width: 36px;
+    height: 36px;
+  }
+
+  .vinyl-stage-tile {
+    width: 154px;
+    max-width: 154px;
+    padding: 14px;
+  }
+
+  /* Responsive flow for 7 postage-stamp photos on narrow screens (scoped to grid only!) */
   .seasons-canvas {
     height: auto;
     min-height: 100%;
@@ -1607,23 +1675,28 @@ button:focus-visible {
     height: auto;
   }
 
-  .stamp-frame {
+  .seasons-grid .stamp-frame {
     position: relative;
-    left: auto !important;
-    top: auto !important;
-    width: 100% !important;
-    height: 160px !important;
+    left: auto;
+    top: auto;
+    width: 100%;
+    height: 160px;
   }
 
-  .stamp-slot-1 {
+  .seasons-grid .stamp-slot-1 {
     grid-column: span 2;
     max-width: 224px;
-    height: 274px !important;
+    height: 274px;
     margin: 0 auto;
   }
 
-  .stamp-slot-1 .stamp-photo-img {
+  .seasons-grid .stamp-slot-1 .stamp-photo-img {
     object-position: center 15%;
+  }
+
+  .seasons-lightbox-card {
+    width: min(84vw, 310px);
+    height: min(78dvh, 470px);
   }
 
   .seasons-caption {

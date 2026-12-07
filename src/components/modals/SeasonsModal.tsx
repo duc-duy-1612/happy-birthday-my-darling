@@ -73,8 +73,16 @@ export const SeasonsModal: React.FC<SeasonsModalProps> = ({ onClose }) => {
                 exit={{ scale: 0.94, opacity: 0 }}
                 onClick={(e) => e.stopPropagation()}
               >
-                <span className="stamp-photo-box">
-                  <img src={lightboxPhoto.src} alt={lightboxPhoto.alt} />
+                <span className="stamp-photo-box seasons-lightbox-photo-box">
+                  <img
+                    src={lightboxPhoto.src}
+                    alt={lightboxPhoto.alt}
+                    className={
+                      lightboxPhoto.id === 's4'
+                        ? 'seasons-lightbox-img seasons-lightbox-img--contain'
+                        : 'seasons-lightbox-img'
+                    }
+                  />
                 </span>
                 <p className="seasons-lightbox-caption">{lightboxPhoto.caption}</p>
                 <button
