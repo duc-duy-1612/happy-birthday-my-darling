@@ -1,0 +1,11 @@
+node_modules
+dist
+.DS_Store
+*.log
+*.tsbuildinfo
+
+# Local agent workspace & immutable raw source media (root-anchored only!)
+/.agents/
+/ig_enzayamakes_DgSflqvvnrl_001_video.mp4
+/mhien/
+/music/

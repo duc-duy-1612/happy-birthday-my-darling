@@ -1,0 +1,53 @@
+:root {
+  /* Stage & Window Surfaces */
+  --bg-cream-stage: #f3f1ea;
+  --window-brown-border: #613e2d;
+  --window-brown-inner: #40261b;
+  --window-surface: #f1eee6;
+  --window-inner-card: #f7f5f0;
+  --window-hairline: #6d6962;
+  --chrome-btn-bg: #dad6ce;
+  --chrome-btn-hover: #eae6de;
+  --chrome-btn-border: #55504a;
+  --dialog-btn-bg: #e7e3da;
+  --dialog-btn-hover: #dcd6ca;
+
+  /* Ink & Typography */
+  --text-ink: #3c2f2a;
+  --text-heading: #4d3b32;
+  --text-muted: #7e736c;
+
+  /* Hero Sticker Palette */
+  --sticker-paper: #f4f3ef;
+  --sticker-border: #d9dbde;
+  --sticker-blue: #4ab3df;
+  --sticker-pink: #c882bd;
+  --sticker-olive: #6a7e3a;
+
+  /* Spotify Card Palette */
+  --spotify-green-top: #156d23;
+  --spotify-green-mid: #10551b;
+  --spotify-green-bottom: #0b3c12;
+  --spotify-track-hover: rgba(255, 255, 255, 0.08);
+  --spotify-track-active: rgba(255, 255, 255, 0.14);
+  --spotify-accent: #1ed760;
+
+  /* Pastel Pixel Forest Palette */
+  --sky-top: #74cfee;
+  --sky-mid: #a7e4f8;
+  --sky-bottom: #d9f2fb;
+
+  /* Typography */
+  --font-display: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-mono: 'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  --font-seasons: 'Quicksand', 'Inter', sans-serif;
+
+  /* Elevation & Radii */
+  --radius-modal: 18px;
+  --radius-tile: 16px;
+  --radius-spotify: 12px;
+  --shadow-modal: 0 22px 54px rgba(32, 24, 48, 0.24), 0 4px 12px rgba(32, 24, 48, 0.1);
+  --shadow-sticker: 0 6px 18px rgba(45, 38, 65, 0.14);
+  --shadow-stamp: 0 4px 12px rgba(60, 47, 42, 0.14);
+  --shadow-vinyl-tile: 0 10px 28px rgba(60, 47, 42, 0.08);
+}
